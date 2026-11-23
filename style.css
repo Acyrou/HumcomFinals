@@ -1,13 +1,7 @@
 body {
-    background-color: #fffde7;
-}
-nav{
-    background-color: #ffdbad;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    flex-wrap: wrap;
-    padding: 22px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffde5;
+    color: #222;
 }
 .banner {
     height: 350px;
@@ -19,4 +13,76 @@ nav{
     display: flex;
     align-items: center;
     justify-content: center;
+    border-radius: 8px;
+    box-shadow:10px 10px 20px rgb(0, 0, 0, 0.2);
 }
+.content {
+    border: 1px solid#ccc;
+    padding: 16px;
+    background-color: #CFEBFF;
+    border-radius: 8px;
+    box-shadow: 10px 10px 20px rgb(0, 0, 0, 0.2);
+}
+
+.hambuger {
+    display: inline-block;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    position: relative;
+}
+.hambuger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background:#333;
+    border-radius: 2px;
+    position: absolute;
+    left: 0;
+
+}
+.hambuger span:nth-child(1) {top: 0;}
+.hambuger span:nth-child(2) {top: 9px;}
+.hambuger span:nth-child(3) {top: 18px;}
+
+.nav-wrapper{
+    position: relative;
+    display: inline-block;
+}
+#nav-toggle{
+    display: none;
+}
+.menu-btn{
+    display: inline-block;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size:24px ;
+    border: 1px solid#ccc;
+    border-radius: 6px;
+    background: #f9f9f9;
+}
+.nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background: #fff;
+    border: 1px #ccc;
+    border-radius:0 0 8px 8px ;
+    box-shadow: 0 4px 12px rgb(0, 0, 0, 0.15);
+    z-index: 10;
+}
+#nav-toggle:checked~.nav{
+    display: block;
+}
+.nav a{
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #333;
+}
+.nav a:hover{
+    background: #f0f0f0;
+}
+

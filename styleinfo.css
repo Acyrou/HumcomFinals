@@ -46,10 +46,13 @@ p {
     font-weight: bold;
 }
 
-nav {
+nav{
+    background-color: #ffdbad;
     display: flex;
-    gap: 25px;
+    justify-content: space-around;
+    align-items: center;
     flex-wrap: wrap;
+    padding: 22px 10px;
 }
 
 nav a {
