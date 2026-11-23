@@ -1,0 +1,22 @@
+body {
+    background-color: #fffde7;
+}
+nav{
+    background-color: #ffdbad;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 22px 10px;
+}
+.banner {
+    height: 350px;
+    margin: 10px 20px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6YUhMb4KrrQHqDN8f96YCI9VVK0n1MgTY73EpUiZSZkhB15-E7m56Eec&s=10);
+    background-size: cover;
+   background-position:center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
