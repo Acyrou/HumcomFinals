@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Appreciation - Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topbar">
+        <a class="site-name" href="index.html">Art Appreciation</a>
+        <div class="nav-wrapper">
+            <input type="checkbox" id="nav-toggle">
+            <label for="nav-toggle" class="menu-btn" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="nav">
+                <a href="index.html">HOME</a>
+                <a href="info.html">INFO</a>
+                <a href="facts.html">FACTS</a>
+                <a href="articles.html">ARTICLES</a>
+                <a href="creativeSpace.html">CREATIVE SPACE</a>
+                <a href="feedback.html">FEEDBACK</a>
+                <a href="contact.html">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="feedback-page">
+        <h2>FEEDBACK</h2>
+
+        <form class="feedback-form">
+            <div class="feedback-fields">
+                <input class="feedback-field" type="text" name="name" placeholder="NAME" aria-label="Name">
+                <input class="feedback-field" type="email" name="email" placeholder="EMAIL" aria-label="Email">
+                <input class="feedback-field" type="text" name="subject" placeholder="SUBJECT" aria-label="Subject">
+            </div>
+
+            <textarea class="feedback-message" name="message" placeholder="MESSAGE" aria-label="Feedback message" required></textarea>
+
+            <button class="feedback-submit" type="submit">SUBMIT</button>
+            <p class="feedback-status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <script>
+        document.querySelector(".feedback-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            this.reset();
+            document.querySelector(".feedback-status").textContent = "Thank you! Your feedback was submitted.";
+        });
+    </script>
+</body>
+</html>
