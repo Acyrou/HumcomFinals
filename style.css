@@ -14,13 +14,62 @@ body {
     background-image:
         linear-gradient(to top, #fffce1 0%, rgba(255, 252, 225, 0) 24%),
         linear-gradient(120deg, rgba(243, 217, 177, 0.18) 0%, rgba(215, 233, 239, 0.12) 52%, rgba(184, 215, 206, 0.18) 100%),
-        url("https://upload.wikimedia.org/wikipedia/commons/5/54/Claude_Monet%2C_Impression%2C_soleil_levant.jpg");
+        url("images/research-artist-painting.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.banner-copy {
+    max-width: 760px;
+    padding: 24px;
+    text-align: center;
+    text-shadow: 0 1px 8px rgba(255, 255, 255, 0.8);
+}
+.banner-copy h1 {
+    font-size: 34px;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+.banner-copy p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+.hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+    text-shadow: none;
+}
+.site-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 16px;
+    border: 1px solid #375a78;
+    border-radius: 6px;
+    background: #375a78;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+.site-cta-secondary {
+    background: #fff;
+    color: #234f67;
+}
+.site-cta:hover,
+.site-cta:focus-visible {
+    background: #234f67;
+    color: #fff;
+    outline: 2px solid #fff;
+    outline-offset: 2px;
 }
 .content {
     box-sizing: border-box;
@@ -32,6 +81,77 @@ body {
     background-color: #CFEBFF;
     border-radius: 8px;
     box-shadow: 10px 10px 20px rgb(0, 0, 0, 0.2);
+}
+.content h2 {
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: 1.3;
+}
+.content p {
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+.content a:not(.site-cta),
+.page-next-step a:not(.site-cta) {
+    color: #234f67;
+    font-weight: 700;
+}
+.page-intro {
+    max-width: 760px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+.page-next-step {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+.support-page {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.support-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+.support-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 76px;
+    padding: 16px;
+    border: 1px solid rgba(35, 79, 103, 0.2);
+    border-radius: 6px;
+    background: #fff;
+    font-size: 15px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+.support-check input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+    margin-top: 2px;
+    accent-color: #375a78;
+}
+.support-note {
+    margin-top: 18px;
+    border-left: 3px solid #53879b;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .topbar {
@@ -184,15 +304,69 @@ nav a {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 24px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .facts-content {
-    min-height: 280px;
     margin: 0;
     background-color: #cfebff;
     border-radius: 12px;
     padding: 24px;
+}
+
+.facts-content h3 {
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.facts-content p {
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 1.65;
+}
+
+.research-study + .research-study {
+    border-top: 1px solid rgba(34, 34, 34, 0.18);
+    margin-top: 18px;
+    padding-top: 16px;
+}
+
+.research-study h4,
+.research-sources h4 {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.facts-content .research-takeaway {
+    border-left: 3px solid #53879b;
+    margin-top: 20px;
+    padding-left: 14px;
+}
+
+.research-sources {
+    border-top: 1px solid rgba(34, 34, 34, 0.18);
+    margin-top: 20px;
+    padding-top: 16px;
+}
+
+.research-sources ul {
+    display: grid;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+.research-sources li,
+.research-sources a {
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.research-sources a {
+    color: #234f67;
 }
 
 .facts-photo-link {
@@ -207,7 +381,9 @@ nav a {
 
 .facts-photo-row img {
     width: 100%;
-    height: 95px;
+    height: auto;
+    flex: 1 1 0;
+    min-height: 95px;
     object-fit: cover;
     border-radius: 8px;
     box-shadow: 0 6px 16px rgba(34, 34, 34, 0.22);
@@ -220,27 +396,46 @@ nav a {
 }
 
 .links-row a {
+    display: inline-block;
+    padding: 8px;
     color: #333;
     font-size: 10px;
     letter-spacing: 1px;
     text-decoration: none;
-}
-.video-placeholder {
-    width: 100%;
-    height: 95px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(180deg, #dcecff 0%, #dcecff 62%, #f7f9f5 62%, #f7f9f5 100%);
-    border-radius: 8px;
-    box-shadow: 0 6px 16px rgba(34, 34, 34, 0.22);
+    border-radius: 4px;
+    transition: background-color 150ms ease, color 150ms ease;
 }
 
-.video-placeholder span {
-    color: #375a78;
-    font-size: 8px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.links-row a:hover,
+.links-row a:focus-visible {
+    background-color: #cfebff;
+    color: #1b4f72;
+}
+.youtube-video-link {
+    width: 100%;
+    min-height: 95px;
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    background: #dcecff;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(34, 34, 34, 0.22);
+    color: #234f67;
+    text-decoration: none;
+}
+
+.youtube-video-link:hover,
+.youtube-video-link:focus-visible {
+    background: #c4e3f5;
+    outline: 2px solid #234f67;
+    outline-offset: 2px;
+}
+
+.youtube-video-link span {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.4;
 }
 .article-placeholder {
     width: 100%;
@@ -260,16 +455,16 @@ nav a {
     letter-spacing: 1px;
 }
 .articles-layout {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 18px;
-    align-items: start;
-}
-
-.articles-text-list {
     display: flex;
     flex-direction: column;
     gap: 12px;
+}
+
+.article-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 18px;
+    align-items: stretch;
 }
 
 .articles-text-box {
@@ -279,15 +474,33 @@ nav a {
     border-radius: 12px;
     padding: 18px;
 }
-.article-video {
-    width: 100%;
-    height: 95px;
-    object-fit: cover;
-    display: block;
-    border-radius: 8px;
-    background: #dcecff;
-    box-shadow: 0 6px 16px rgba(34, 34, 34, 0.22);
+
+.articles-text-box h3 {
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 1.35;
+    margin-bottom: 8px;
 }
+
+.articles-text-box p {
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 1.6;
+}
+
+.articles-text-box p + p {
+    margin-top: 10px;
+}
+
+.articles-text-box .article-citation {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.articles-text-box a {
+    color: #234f67;
+}
+
 .creative-page {
     min-height: calc(100vh - 65px);
 }
@@ -446,7 +659,7 @@ nav a {
     background: #9ca9ad;
 }
 .feedback-page {
-    width: 50%;
+    width: min(760px, calc(100% - 40px));
     margin: 24px auto;
     background: #cfebff;
     border-radius: 12px;
@@ -474,15 +687,15 @@ nav a {
 
 .feedback-field {
     width: 100%;
-    height: 22px;
+    min-height: 42px;
     border: 0;
     outline: none;
     background: #fff;
     border-radius: 7px;
     color: #375a78;
-    font-size: 7px;
-    letter-spacing: 1px;
-    padding: 0 10px;
+    font-size: 14px;
+    letter-spacing: 0;
+    padding: 8px 10px;
 }
 
 .feedback-message {
@@ -495,8 +708,8 @@ nav a {
     border-radius: 12px;
     color: #375a78;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 8px;
-    letter-spacing: 1px;
+    font-size: 14px;
+    letter-spacing: 0;
     padding: 12px;
 }
 
@@ -507,18 +720,25 @@ nav a {
     border-radius: 6px;
     background: #375a78;
     color: #fff;
-    padding: 7px 14px;
-    font-size: 8px;
-    letter-spacing: 1px;
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 14px;
+    letter-spacing: 0;
     cursor: pointer;
 }
 
 .feedback-status {
-    min-height: 12px;
+    min-height: 18px;
     margin-top: 8px;
     color: #375a78;
-    font-size: 8px;
+    font-size: 13px;
     text-align: right;
+}
+.form-note {
+    margin-top: 10px;
+    color: #4a5e66;
+    font-size: 12px;
+    line-height: 1.5;
 }
 .contact-page {
     min-height: calc(100vh - 65px);
@@ -584,12 +804,26 @@ nav a {
     background: #fff;
     border-radius: 16px;
     color: #375a78;
-    font-size: 7px;
-    letter-spacing: 1px;
+    font-size: 14px;
+    letter-spacing: 0;
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    justify-content: center;
-    padding-top: 22px;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 22px;
+    line-height: 1.6;
+}
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.application-form > p {
+    color: #4a5e66;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 1.5;
 }
 
 @media (max-width: 700px) {
@@ -598,17 +832,35 @@ nav a {
     }
 
     .facts-photo-row {
-        grid-template-columns: repeat(3, 1fr);
         display: grid;
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    .articles-layout {
+    .facts-photo-row img {
+        height: 95px;
+        min-height: 0;
+    }
+
+    .article-row {
         grid-template-columns: 1fr;
     }
 
     .creative-photo-row,
     .creative-card-row {
         grid-template-columns: 1fr;
+    }
+
+    .support-list {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-copy h1 {
+        font-size: 28px;
+    }
+
+    .hero-cta-row {
+        flex-direction: column;
+        align-items: stretch;
     }
 
     .feedback-page {

@@ -22,6 +22,7 @@
                 <a href="info.html">INFO</a>
                 <a href="facts.html">FACTS</a>
                 <a href="articles.html">ARTICLES</a>
+                <a href="support.html">SUPPORT</a>
                 <a href="creativeSpace.html">CREATIVE SPACE</a>
                 <a href="feedback.html">FEEDBACK</a>
                 <a href="contact.html">CONTACT</a>
@@ -30,7 +31,8 @@
     </header>
 
     <main class="feedback-page">
-        <h2>FEEDBACK</h2>
+        <h2>Share Your Feedback</h2>
+        <p class="page-intro">Tell us what was useful or what could be clearer. Your perspective can help make this resource more helpful to visitors.</p>
 
         <form class="feedback-form">
             <div class="feedback-fields">
@@ -41,8 +43,9 @@
 
             <textarea class="feedback-message" name="message" placeholder="MESSAGE" aria-label="Feedback message" required></textarea>
 
-            <button class="feedback-submit" type="submit">SUBMIT</button>
+            <button class="feedback-submit" type="submit">Send feedback</button>
             <p class="feedback-status" aria-live="polite"></p>
+            <p class="form-note">This is a demo form. Your message is not sent or stored.</p>
         </form>
     </main>
 
@@ -50,7 +53,7 @@
         document.querySelector(".feedback-form").addEventListener("submit", function (event) {
             event.preventDefault();
             this.reset();
-            document.querySelector(".feedback-status").textContent = "Thank you! Your feedback was submitted.";
+            document.querySelector(".feedback-status").textContent = "Thanks for sharing. This demo does not send or store your message.";
         });
     </script>
 </body>
